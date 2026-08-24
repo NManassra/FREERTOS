@@ -1,40 +1,35 @@
 # FreeRTOS ESP32 Control Project
 
-> Strong supporting — Embedded and systems · Birzeit University Computer Engineering portfolio
+> Embedded systems portfolio project · ESP32 · FreeRTOS · IoT
 
-A collaborative ESP32 project using FreeRTOS tasks and a Blynk mobile interface for remote interaction and game/control behavior.
+A collaborative ESP32 application built with FreeRTOS tasks and a Blynk mobile interface for remote control and interactive behavior.
 
-## What this demonstrates
+## Engineering focus
 
-- ESP32
-- FreeRTOS
-- Arduino
-- task-based concurrency
-- IoT
-- Blynk
+- Task-based concurrency with FreeRTOS
+- ESP32/Arduino development
+- Mobile-to-device interaction through Blynk
+- Hardware control and event handling
+- Coordinating real-time tasks safely
+
+## Run locally
+
+1. Open the ESP32 sketch in Arduino IDE.
+2. Install ESP32 board support and the libraries referenced by the sketch.
+3. Create your own Blynk project and provide credentials through local configuration.
+4. Select the correct board and serial port.
+5. Build, flash, and monitor the device.
+
+Never commit live Blynk tokens or device credentials.
 
 ## Repository contents
 
-The archive contains the ESP32 sketch, Blynk configuration notes, and interface screenshots; a curated source view is being normalized.
-
-## Getting started
-
-Open the ESP32 sketch in the Arduino IDE, configure board support and required libraries, and provide your own Blynk credentials.
-
-> This is an academic project preserved as portfolio evidence. Review and configure any environment-specific paths, credentials, hardware pins, or dependencies before running it.
-
-## Related portfolio work
-
-- [Multiplication-Tasks-using-defferent-methods](https://github.com/NManassra/Multiplication-Tasks-using-defferent-methods)
-- [Scheduling_-Operating-System](https://github.com/NManassra/Scheduling_-Operating-System)
-- [LinuxManual_Py](https://github.com/NManassra/LinuxManual_Py)
-- [LinuxManualGenerator](https://github.com/NManassra/LinuxManualGenerator)
-- [Socket-Programming](https://github.com/NManassra/Socket-Programming)
+The original archive contains the sketch, interface screenshots, and configuration notes.
 
 ## Credits
 
-Collaborative academic work by Noura Manassra (1212359) and Mariam (1211115), as identified by the original submission filenames. Original repository history and artifacts are preserved.
+Collaborative academic work by Noura Manassra and Mariam. Original artifacts and repository history are preserved.
 
-## Portfolio focus
+## Portfolio context
 
-This repository supports my broader focus on **Backend + AI engineering**, including APIs, data, intelligent systems, security, systems fundamentals, and practical problem-solving.
+Part of my Computer Engineering foundation and **Full-Stack + AI** portfolio, demonstrating concurrency, hardware/software integration, and end-to-end system thinking.
